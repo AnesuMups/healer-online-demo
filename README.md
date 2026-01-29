@@ -63,3 +63,4 @@ Online health platform: free consultation form, membership (Individual $10 / Fam
 - HTTPS in production; secrets in env only.
 - Session cookie is httpOnly, secure in production.
 - No card data stored; Stripe handles payment.
+"# healer-online-demo" 
